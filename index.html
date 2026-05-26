@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>30K.com.br — Domínio Premium à Venda</title>
+  <meta name="description" content="30K.com.br — domínio premium disponível para venda. Curto, numérico, universal. Perfeito para finanças, marketing, lifestyle e muito mais." />
+  <meta property="og:title" content="30K.com.br — Domínio Premium à Venda" />
+  <meta property="og:description" content="30K: a linguagem universal de conquistas. Domínio disponível para aquisição." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --accent: #00C896;
+      --accent-light: #00F0B5;
+      --accent-dim: rgba(0,200,150,0.12);
+      --dark: #080C0A;
+      --dark-2: #0F1510;
+      --dark-3: #162018;
+      --text: #EDF5F0;
+      --text-dim: rgba(237,245,240,0.55);
+      --border: rgba(0,200,150,0.18);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--dark);
+      color: var(--text);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.35;
+    }
+
+    .glow-bg {
+      position: fixed;
+      width: 900px;
+      height: 900px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,200,150,0.05) 0%, transparent 70%);
+      top: -300px;
+      left: 50%;
+      transform: translateX(-50%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+
+    header { padding: 32px 0 0; text-align: center; }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-dim);
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent-light);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 48px;
+    }
+
+    .badge-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: #4CAF50;
+      box-shadow: 0 0 8px #4CAF50;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    /* HERO */
+    .hero { padding: 60px 0 80px; text-align: center; }
+
+    .domain-name {
+      font-size: clamp(80px, 18vw, 160px);
+      font-weight: 900;
+      line-height: 0.9;
+      letter-spacing: -0.04em;
+      background: linear-gradient(135deg, #00F0B5 0%, #00C896 45%, #007A5C 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 6px;
+      position: relative;
+    }
+
+    .domain-name::after {
+      content: '30K';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #00F0B5 0%, #00C896 45%, #007A5C 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      filter: blur(28px);
+      opacity: 0.3;
+      z-index: -1;
+    }
+
+    .domain-ext {
+      font-size: clamp(20px, 4vw, 36px);
+      font-weight: 700;
+      color: var(--text-dim);
+      letter-spacing: 0.02em;
+      margin-bottom: 40px;
+    }
+
+    .domain-tld {
+      font-size: clamp(12px, 1.8vw, 15px);
+      color: var(--text-dim);
+      font-weight: 400;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 40px;
+    }
+
+    .hero-headline {
+      font-size: clamp(22px, 4vw, 36px);
+      font-weight: 700;
+      line-height: 1.25;
+      margin-bottom: 20px;
+      max-width: 680px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero-headline em {
+      font-style: normal;
+      color: var(--accent-light);
+    }
+
+    .hero-sub {
+      font-size: clamp(15px, 2vw, 18px);
+      color: var(--text-dim);
+      line-height: 1.7;
+      max-width: 540px;
+      margin: 0 auto 56px;
+    }
+
+    /* STATS */
+    .stats {
+      display: flex;
+      justify-content: center;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: var(--dark-2);
+      overflow: hidden;
+      max-width: 720px;
+      margin: 0 auto 80px;
+    }
+
+    .stat {
+      flex: 1;
+      padding: 28px 16px;
+      text-align: center;
+      border-right: 1px solid var(--border);
+    }
+
+    .stat:last-child { border-right: none; }
+
+    .stat-value {
+      font-size: clamp(20px, 4vw, 32px);
+      font-weight: 800;
+      color: var(--accent-light);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+
+    .stat-label {
+      font-size: 11px;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 500;
+    }
+
+    /* MEANINGS */
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin: 0 0 56px;
+    }
+
+    .divider-line { flex: 1; height: 1px; background: var(--border); }
+
+    .divider-label {
+      font-size: 11px;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      white-space: nowrap;
+    }
+
+    .section-title {
+      font-size: clamp(18px, 3vw, 26px);
+      font-weight: 700;
+      margin-bottom: 32px;
+      text-align: center;
+    }
+
+    /* MEANINGS GRID */
+    .meanings {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-bottom: 60px;
+    }
+
+    .meaning-card {
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 20px;
+      text-align: center;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .meaning-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-3px);
+    }
+
+    .meaning-icon { font-size: 36px; margin-bottom: 12px; display: block; }
+    .meaning-value { font-size: 22px; font-weight: 800; color: var(--accent-light); margin-bottom: 4px; }
+    .meaning-label { font-size: 13px; color: var(--text-dim); line-height: 1.4; }
+
+    /* USE CASES */
+    .usecases {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+      margin-bottom: 80px;
+    }
+
+    .usecase-card {
+      background: var(--dark-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .usecase-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .usecase-icon { font-size: 30px; margin-bottom: 14px; display: block; }
+    .usecase-title { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .usecase-desc { font-size: 14px; color: var(--text-dim); line-height: 1.6; }
+
+    /* PREMIUM */
+    .premium-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-bottom: 80px;
+    }
+
+    .premium-item {
+      background: var(--dark-3);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .premium-check { color: var(--accent); font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+
+    .premium-text { font-size: 14px; color: var(--text-dim); line-height: 1.5; }
+    .premium-text strong { color: var(--text); display: block; font-weight: 600; margin-bottom: 2px; }
+
+    /* CTA */
+    .cta-section {
+      background: linear-gradient(135deg, var(--dark-2) 0%, var(--dark-3) 100%);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 56px 40px;
+      text-align: center;
+      margin-bottom: 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      top: -100px; left: 50%;
+      transform: translateX(-50%);
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,200,150,0.07) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .cta-title { font-size: clamp(22px, 4vw, 34px); font-weight: 800; margin-bottom: 12px; }
+    .cta-sub { color: var(--text-dim); font-size: 16px; margin-bottom: 36px; line-height: 1.6; }
+
+    .cta-email-block {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--dark);
+      border: 1px solid var(--accent);
+      border-radius: 12px;
+      padding: 18px 28px;
+      margin-bottom: 20px;
+      cursor: pointer;
+      transition: background 0.2s, box-shadow 0.2s;
+      text-decoration: none;
+    }
+
+    .cta-email-block:hover {
+      background: var(--accent-dim);
+      box-shadow: 0 0 32px rgba(0,200,150,0.15);
+    }
+
+    .cta-email-icon { font-size: 22px; }
+    .cta-email-text {
+      font-size: clamp(15px, 2.5vw, 19px);
+      font-weight: 700;
+      color: var(--accent-light);
+      letter-spacing: 0.01em;
+    }
+
+    .cta-hint { font-size: 13px; color: var(--text-dim); }
+    .copy-feedback { display: none; font-size: 13px; color: #4CAF50; margin-top: 8px; }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      text-align: center;
+    }
+
+    .footer-text { font-size: 13px; color: var(--text-dim); line-height: 1.8; }
+    .footer-domain { color: var(--accent); font-weight: 600; }
+
+    @media (max-width: 600px) {
+      .stats { flex-direction: column; }
+      .stat { border-right: none; border-bottom: 1px solid var(--border); }
+      .stat:last-child { border-bottom: none; }
+      .cta-section { padding: 40px 24px; }
+      .domain-ext { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="glow-bg"></div>
+
+  <div class="container">
+    <header>
+      <div class="badge">
+        <span class="badge-dot"></span>
+        Domínio disponível para venda
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="domain-name">30K</div>
+      <div class="domain-ext">.com.br</div>
+      <p class="domain-tld">Domínio Premium · Registro.br Oficial · 9 caracteres</p>
+
+      <h1 class="hero-headline">
+        A linguagem universal de <em>conquistas</em><br />agora disponível para sua marca
+      </h1>
+      <p class="hero-sub">
+        <strong>30K</strong> é entendido por todos — em qualquer idioma, em qualquer plataforma.<br />
+        Seguidores, salário, quilômetros, metas. Um domínio que já <em>comunica</em>.
+      </p>
+
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-value">9</div>
+          <div class="stat-label">Caracteres totais</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">3</div>
+          <div class="stat-label">Chars antes do ponto</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">.com.br</div>
+          <div class="stat-label">Ext. comercial BR</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value">∞</div>
+          <div class="stat-label">Aplicações possíveis</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MEANINGS -->
+    <div class="divider">
+      <div class="divider-line"></div>
+      <span class="divider-label">30K significa tudo isso</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <div class="meanings">
+      <div class="meaning-card">
+        <span class="meaning-icon">📱</span>
+        <div class="meaning-value">30K</div>
+        <div class="meaning-label">Seguidores<br/>O milestone dos criadores de conteúdo</div>
+      </div>
+      <div class="meaning-card">
+        <span class="meaning-icon">💰</span>
+        <div class="meaning-value">R$ 30K</div>
+        <div class="meaning-label">Salário / Renda<br/>Meta financeira dos profissionais BR</div>
+      </div>
+      <div class="meaning-card">
+        <span class="meaning-icon">🏃</span>
+        <div class="meaning-value">30 km</div>
+        <div class="meaning-label">Corrida / Ciclismo<br/>Distância de elite no esporte</div>
+      </div>
+      <div class="meaning-card">
+        <span class="meaning-icon">📈</span>
+        <div class="meaning-value">30.000</div>
+        <div class="meaning-label">Leads / Clientes<br/>Marco de escala para negócios</div>
+      </div>
+    </div>
+
+    <!-- USE CASES -->
+    <div class="divider">
+      <div class="divider-line"></div>
+      <span class="divider-label">Aplicações estratégicas</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <h2 class="section-title">Quem precisa deste domínio?</h2>
+
+    <div class="usecases">
+      <div class="usecase-card">
+        <span class="usecase-icon">📲</span>
+        <div class="usecase-title">Plataforma de Criadores</div>
+        <p class="usecase-desc">Hub para influenciadores na faixa dos 30K seguidores — monetização, cursos, comunidade e ferramentas de crescimento.</p>
+      </div>
+      <div class="usecase-card">
+        <span class="usecase-icon">💸</span>
+        <div class="usecase-title">Fintech & Investimentos</div>
+        <p class="usecase-desc">Plataforma de metas financeiras, carteira de investimentos ou crédito pessoal. "Chegue aos 30K" como proposta de valor.</p>
+      </div>
+      <div class="usecase-card">
+        <span class="usecase-icon">🏅</span>
+        <div class="usecase-title">Esporte & Corridas</div>
+        <p class="usecase-desc">Comunidade de corredores, ciclistas ou triatletas focados em provas de longa distância. Nome memorável para eventos.</p>
+      </div>
+      <div class="usecase-card">
+        <span class="usecase-icon">🛒</span>
+        <div class="usecase-title">E-commerce & Ofertas</div>
+        <p class="usecase-desc">Marketplace ou clube de compras com foco em produtos até R$30K — veículos, eletrônicos, móveis, imóveis compactos.</p>
+      </div>
+      <div class="usecase-card">
+        <span class="usecase-icon">🎯</span>
+        <div class="usecase-title">Marketing & Agências</div>
+        <p class="usecase-desc">Agência de performance ou growth hacking. Um nome que já comunica escala — 30K leads, 30K visitantes, 30K conversões.</p>
+      </div>
+      <div class="usecase-card">
+        <span class="usecase-icon">🎓</span>
+        <div class="usecase-title">EdTech & Cursos</div>
+        <p class="usecase-desc">Plataforma de educação profissional para quem quer chegar ao salário de R$30K — programação, finanças, negócios.</p>
+      </div>
+    </div>
+
+    <!-- WHY PREMIUM -->
+    <div class="divider">
+      <div class="divider-line"></div>
+      <span class="divider-label">Por que é premium</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <h2 class="section-title">Ativos únicos deste domínio</h2>
+
+    <div class="premium-grid">
+      <div class="premium-item">
+        <span class="premium-check">◆</span>
+        <div class="premium-text">
+          <strong>Ultracurto</strong>
+          Apenas 3 caracteres antes do ponto. Raridade absoluta no .com.br — a maioria está tomada há décadas.
+        </div>
+      </div>
+      <div class="premium-item">
+        <span class="premium-check">◆</span>
+        <div class="premium-text">
+          <strong>Numérico + alfa</strong>
+          Combinações alfanuméricas curtas têm liquidez alta no mercado secundário. Valorização histórica comprovada.
+        </div>
+      </div>
+      <div class="premium-item">
+        <span class="premium-check">◆</span>
+        <div class="premium-text">
+          <strong>Linguagem universal</strong>
+          "30K" é compreendido em português, inglês e espanhol sem tradução. Expansão internacional sem rebranding.
+        </div>
+      </div>
+      <div class="premium-item">
+        <span class="premium-check">◆</span>
+        <div class="premium-text">
+          <strong>Fácil de lembrar</strong>
+          Domínio que se dita no rádio, em podcast, em story. Zero ambiguidade de escrita — sem hifens, sem underline.
+        </div>
+      </div>
+      <div class="premium-item">
+        <span class="premium-check">◆</span>
+        <div class="premium-text">
+          <strong>.com.br consolidado</strong>
+          A extensão mais confiável e reconhecida do Brasil. Máxima credibilidade junto ao consumidor brasileiro.
+        </div>
+      </div>
+      <div class="premium-item">
+        <span class="premium-check">◆</span>
+        <div class="premium-text">
+          <strong>Versatilidade total</strong>
+          Serve para qualquer nicho — finanças, esporte, tech, varejo. O comprador define o posicionamento.
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="cta-section" id="contato">
+      <h2 class="cta-title">Adquira 30K.com.br</h2>
+      <p class="cta-sub">
+        Transferência via Registro.br com toda a documentação legal.<br />
+        Negociação direta, sem intermediários.
+      </p>
+
+      <a class="cta-email-block" href="mailto:dominiodisponivelsp@gmail.com?subject=Interesse em 30K.com.br&body=Olá, tenho interesse em adquirir o domínio 30K.com.br. Podemos conversar?" id="emailBtn">
+        <span class="cta-email-icon">✉</span>
+        <span class="cta-email-text">dominiodisponivelsp@gmail.com</span>
+      </a>
+
+      <p class="cta-hint">Clique para enviar e-mail · Transferência por Registro.br · Pagamento seguro</p>
+      <p class="copy-feedback" id="copyFeedback">E-mail copiado!</p>
+    </section>
+
+    <footer>
+      <p class="footer-text">
+        <span class="footer-domain">30K.com.br</span> — Domínio premium disponível para venda<br />
+        Registrado no <strong>Registro.br</strong> · Transferência oficial garantida<br />
+        <span style="opacity:0.4; font-size:12px;">© 2026 · Todos os direitos reservados ao atual titular</span>
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('emailBtn').addEventListener('click', function() {
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText('dominiodisponivelsp@gmail.com').then(() => {
+          document.getElementById('copyFeedback').style.display = 'block';
+          setTimeout(() => { document.getElementById('copyFeedback').style.display = 'none'; }, 2500);
+        }).catch(() => {});
+      }
+    });
+  </script>
+</body>
+</html>
